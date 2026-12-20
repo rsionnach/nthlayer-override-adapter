@@ -19,3 +19,15 @@ updates:
       day: monday
       time: "08:00"
       timezone: Europe/Dublin
+    groups:
+      ci-actions:
+        patterns:
+          - "*"
+        update-types:
+          - "patch"
+          - "minor"
+      ci-actions-major:
+        patterns:
+          - "*"
+        update-types:
+          - "major"
