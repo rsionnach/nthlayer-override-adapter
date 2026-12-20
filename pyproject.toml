@@ -18,6 +18,8 @@ dependencies = [
     # WHY THE FLOOR (opensrm-wo62.1): the version this repo is now built and tested
     # against (rule 16: the floor is the installed sibling). Bump it on
     # every nthlayer-common minor release: the floor guard fails until you do.
+    # 6.0.0 (opensrm-wb6v.5): the installed sibling. The adapter uses no manifest
+    # API, so 6.0's embedded JudgmentSLO refusal does not reach it.
     # [otel] (opensrm-a829): the OTel logs SDK and OTLP gRPC log exporter
     # that init_telemetry installs for the nthlayer.reversal log record. It
     # replaces the adapter's own opentelemetry-sdk / -exporter-otlp

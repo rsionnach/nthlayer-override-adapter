@@ -77,8 +77,7 @@ def _unconditional_requirements() -> dict[str, Requirement]:
 # would make the parametrised tests skip rather than fail, so the module
 # refuses to collect instead. A test function here would fail as one line in a
 # row of skips, which is easy to read past, and a guard that can go quiet is how
-# nthlayer-common's archetype suite and nthlayer-workers'
-# test_manifest_v2_archetypes.py once passed by never running.
+# nthlayer-common's test_manifest_v2_archetypes.py once passed by never running.
 SIBLINGS = sorted(_sibling_requirements())
 assert SIBLINGS, (
     f"{DISTRIBUTION} declares no unconditional dependency under "
