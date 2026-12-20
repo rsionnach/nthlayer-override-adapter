@@ -100,7 +100,7 @@ src/nthlayer_override_adapter/
 
 ## Runtime + transport dependencies
 
-- `nthlayer-common[otel]>=5.11.0,<6.0.0` — overrides foundation
+- `nthlayer-common[otel]>=6.0.0,<7.0.0` — overrides foundation
   (`OverrideEvent`, `OverridePrivacyConfig`, `map_webhook_to_override`,
   `hash_reviewer`), `metrics_content_type` / `render_metrics`, and
   telemetry (`init_telemetry`, `emit_event`); the `otel` extra brings the
