@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/rsionnach/nthlayer-override-adapter/compare/v0.4.1...v0.4.2) (2026-12-20)
+
+
+### Documentation
+
+* fold advisory notes into the floor comments · opensrm-wb6v.5 ([e22a5c2](https://github.com/rsionnach/nthlayer-override-adapter/commit/e22a5c2e786c066e3aac4d562865be63f6c1bc53))
+
 ## [0.4.1](https://github.com/rsionnach/nthlayer-override-adapter/compare/v0.4.0...v0.4.1) (2026-11-04)
 
 
